@@ -1,0 +1,47 @@
+from unicodedata import name
+
+
+choice = int(input(" please pick option: 1, 2, 3 - "))
+
+if (choice == 1):
+    print("Arguments are passed into the function when it is called, such as greet('fr'), where 'fr' is sent into the function and stored in the parameter lang. A value is returned using the return keyword, which sends the result back to where the function was called and replaces the function call with that value. In this example, the greet function takes a language code as an argument and returns a greeting in that language. The main function calls greet with different language codes and prints the resulting greetings along with names.")
+
+elif( choice == 2):
+    def greet(lang):
+        if lang == 'es':
+            return 'Hola'
+        elif lang == 'fr':
+            return 'Bonjour'
+        elif lang == 'sw':
+            return 'Jambo'
+        elif lang == 'kl':
+            return 'nuqneH'
+        else:
+            return 'Hello'
+    def main():
+        print(greet('en'),'Glenn')
+        print(greet('fr'),'Sabine')
+        print(greet('es'),'Carlos')
+        print(greet('sw'),'Amina')
+        print(greet('kl'),'Worf')
+    main()
+  
+
+if(choice == 3):
+    def greet(lang):
+        if lang == 'es':
+            return 'Hola'
+        elif lang == 'fr':
+            return 'Bonjour'
+        elif lang == 'sw':
+            return 'Jambo'
+        elif lang == 'kl':
+            return 'nuqneH'
+        else:
+            return 'Hello'  
+    def main():
+        name = input("Enter your name: ")
+        language = input("Enter language code (en, es, fr, sw, kl): ")
+        greeting = greet(language)
+        print(greeting, name)
+    main()
